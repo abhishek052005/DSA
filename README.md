@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/abhishek052005/DSA/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhishek052005/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/abhishek052005/DSA/tree/master/0189-rotate-array) |
+| [0344-reverse-string](https://github.com/abhishek052005/DSA/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/abhishek052005/DSA/tree/master/0344-reverse-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/abhishek052005/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
