@@ -5,5 +5,6 @@ class Solution:
             for j in range(i+1,n):
                 if target == nums[i]+nums[j]:
                     return [i,j]
+                
 
         
