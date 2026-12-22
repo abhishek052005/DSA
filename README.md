@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/abhishek052005/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/abhishek052005/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/abhishek052005/DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/abhishek052005/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhishek052005/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/abhishek052005/DSA/tree/master/1470-shuffle-the-array) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/abhishek052005/DSA/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/abhishek052005/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/abhishek052005/DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/abhishek052005/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhishek052005/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/abhishek052005/DSA/tree/master/0012-integer-to-roman) |
 | [0217-contains-duplicate](https://github.com/abhishek052005/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/abhishek052005/DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/abhishek052005/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/abhishek052005/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
@@ -119,5 +122,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/abhishek052005/DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/abhishek052005/DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
