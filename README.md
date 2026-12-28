@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/abhishek052005/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhishek052005/DSA/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/abhishek052005/DSA/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/abhishek052005/DSA/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhishek052005/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/abhishek052005/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/abhishek052005/DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhishek052005/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/abhishek052005/DSA/tree/master/0509-fibonacci-number) |
 ## String
 |  |
 | ------- |
@@ -169,4 +171,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0595-big-countries](https://github.com/abhishek052005/DSA/tree/master/0595-big-countries) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/abhishek052005/DSA/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/abhishek052005/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
