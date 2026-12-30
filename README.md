@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/abhishek052005/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/abhishek052005/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhishek052005/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/abhishek052005/DSA/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/abhishek052005/DSA/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/abhishek052005/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhishek052005/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/abhishek052005/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/abhishek052005/DSA/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/abhishek052005/DSA/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/abhishek052005/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhishek052005/DSA/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/abhishek052005/DSA/tree/master/0507-perfect-number) |
@@ -188,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/abhishek052005/DSA/tree/master/0509-fibonacci-number) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/abhishek052005/DSA/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
